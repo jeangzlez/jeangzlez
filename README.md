@@ -15,6 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I'm Jeannie, an undergraduate from CSULB. 
+- 🌸 My name is Jeannie! NOT GENIE, JEE-ah-nee.
 
-I design and build whatever comes to mind!
+- ✨ I post past school assignments and some of my own ideas
